@@ -1,0 +1,106 @@
+/* src/styles/global.css */
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Roboto", "Helvetica", sans-serif;
+  background-color: #2C2F33;
+  color: #EDEFF1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 2rem;
+  color: #0078D4;
+  margin-bottom: 1rem;
+}
+
+p {
+  font-size: 1rem;
+  margin: 0.5rem 0;
+  color: #000000; /* Texto preto */
+}
+
+.card {
+  background-color: #F4F6F8;
+  padding: 2rem; /* Aumentado de 1.5rem */
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  max-width: 36rem; /* Aumentado de 24rem para 36rem */
+  width: 100%;
+  margin: 1rem;
+  text-align: center;
+  overflow: hidden; /* Contém o conteúdo */
+}
+
+.token-text {
+  word-break: break-all; /* Quebra texto longo */
+  max-height: 8rem; /* Aumentado de 6rem para 8rem */
+  overflow-y: auto; /* Rolagem vertical */
+  padding: 0.5rem;
+  background-color: #fff; /* Fundo branco */
+  border-radius: 0.25rem;
+  color: #000000; /* Texto preto */
+  font-size: 0.9rem; /* Mantido */
+}
+
+.btn {
+  background-color: #0078D4;
+  border: none;
+  padding: 0.5rem 1rem;
+  color: white;
+  font-size: 1rem;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin: 0.25rem; /* Espaçamento entre botões */
+}
+
+.btn:hover {
+  background-color: #F7630C;
+}
+
+.copy-btn {
+  background-color: #0078D4;
+  border: none;
+  padding: 0.5rem 1rem;
+  color: white;
+  font-size: 1rem;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin: 0.25rem; /* Espaçamento */
+}
+
+.copy-btn:hover {
+  background-color: #F7630C;
+}
+
+.link {
+  color: #0078D4;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.link:hover {
+  color: #F7630C;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+  .card {
+    margin: 0.5rem;
+    padding: 1rem;
+    max-width: 20rem; /* Ajuste para telas menores */
+  }
+  p {
+    font-size: 0.9rem;
+  }
+  .token-text {
+    font-size: 0.8rem;
+    max-height: 6rem; /* Ajuste para telas menores */
+  }
+}
